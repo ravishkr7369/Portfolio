@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ravish Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="logo">RK</div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="cv-btn">
+        <i class="fa-solid fa-download" style="margin-right: 10px"></i>Download
+        CV
+      </button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="small-text">Hi, I'm</p>
+
+        <h1>Ravish <span>Kumar</span></h1>
+
+        <h2>MERN Stack Developer</h2>
+
+        <p class="description">
+          I build modern, responsive and scalable full-stack web applications
+          using React.js, Node.js and MongoDB. Passionate about clean code,
+          real-world problem solving and great user experiences.
+        </p>
+
+        <div class="buttons">
+          <button class="primary-btn">Hire Me</button>
+          <button class="secondary-btn" onclick="location.href = '#projects'">
+            View Projects
+          </button>
+        </div>
+
+        <div class="social-icons">
+          <a href="https://github.com/ravishkr7369"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a href="https://www.linkedin.com/in/iamravish"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a href="https://www.instagram.com/ravish._73"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="circle"></div>
+
+        <img src="./images/MyImg.png" alt="RK" />
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="about-text">
+        <h3>About Me</h3>
+
+        <h2>Who I Am</h2>
+
+        <p>
+          I'm a passionate MERN Stack Developer and B.Tech CSE graduate with a
+          strong foundation in building full-stack web applications and REST
+          APIs. I love turning ideas into real-world products — from responsive
+          frontends to secure backends. I'm always eager to learn new
+          technologies and solve challenging problems.
+        </p>
+
+        <button>Read More</button>
+      </div>
+
+      <div class="about-cards">
+        <div class="card">
+          <i class="fa-solid fa-briefcase"></i>
+          <h4>Projects</h4>
+          <p>10+ Completed</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <h4>Education</h4>
+          <p>B.Tech CSE</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-code"></i>
+          <h4>Expertise</h4>
+          <p>MERN Stack Development</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-location-dot"></i>
+          <h4>Location</h4>
+          <p>India</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+      <h2>My Skills</h2>
+
+      <div class="skills-container">
+        <div class="skill-box">Node.js</div>
+        <div class="skill-box">Express</div>
+        <div class="skill-box">MongoDb</div>
+        <div class="skill-box">MySQL</div>
+        <div class="skill-box">DSA</div>
+        <div class="skill-box">OOPs</div>
+        <div class="skill-box">HTML5</div>
+        <div class="skill-box">CSS3</div>
+        <div class="skill-box">JavaScript</div>
+        <div class="skill-box">React.js</div>
+        <div class="skill-box">Tailwind CSS</div>
+        <div class="skill-box">GitHub</div>
+        <div class="skill-box">Git</div>
+        <div class="skill-box">Java</div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+      <div class="title">
+        <h2>Featured Projects</h2>
+      </div>
+
+      <div class="project-container">
+        <div class="project-card">
+          <img src="./images/quick.png" alt="" />
+
+          <div class="project-info">
+            <h3>QuickHaat - Hyperlocal Marketplace Web Application</h3>
+
+            <p>
+              Developed a full-stack hyperlocal marketplace web application
+              enabling local vendors and customers to connect for real-time
+              product discovery, order placement, and service booking.
+            </p>
+
+            <button style="cursor: pointer">View</button>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="./images/resume.png" alt="" />
+
+          <div class="project-info">
+            <h3>Interview AI - AI Interview Preparation Platform</h3>
+
+            <p>
+              Developed an AI-powered interview preparation platform using
+              React.js, Node.js, Express.js, and MongoDB that generates
+              interview questions based on uploaded resumes.
+            </p>
+
+            <button style="cursor: pointer">View</button>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="./images/youtube.jpg" alt="" />
+
+          <div class="project-info">
+            <h3>ReactTube - Full Stack Video Streaming Platform</h3>
+
+            <p>
+              A YouTube-inspired video streaming platform with video uploads,
+              playlists, subscriptions, Shorts, JWT authentication, and
+              Cloudinary storage.
+            </p>
+
+            <button style="cursor: pointer">View</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="contact-left">
+        <h2>Contact Me</h2>
+
+        <p>Let's work together and create something amazing.</p>
+
+        <div class="contact-info">
+          <p>
+            <i
+              class="fa-solid fa-envelope"
+              style="color: #9b5cff; margin-right: 9px"
+            ></i>
+            ravishkr7369@gmail.com
+          </p>
+          <p>
+            <i
+              class="fa-solid fa-phone"
+              style="color: #9b5cff; margin-right: 8px"
+            ></i>
+            +917369902836
+          </p>
+          <p>
+            <i
+              class="fa-solid fa-location-dot"
+              style="color: #9b5cff; margin-right: 16px"
+            ></i
+            >Noida, Uttar Pradesh, India
+          </p>
+        </div>
+      </div>
+
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" />
+
+        <input type="email" placeholder="Your Email" />
+
+        <textarea placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer>Copyright © 2026 Ravish Kumar. All rights reserved.</footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
